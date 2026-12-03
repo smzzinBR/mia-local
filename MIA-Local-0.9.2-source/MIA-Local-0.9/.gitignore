@@ -1,0 +1,15 @@
+.gradle/
+**/build/
+local.properties
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.apk
+*.aab
+.idea/
+.DS_Store
+.pytest_cache/
+*.part
+*.log

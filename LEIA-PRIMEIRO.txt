@@ -1,0 +1,19 @@
+MIA LOCAL 0.9.2 — PACOTE DE COMPILAÇÃO
+
+1. Extraia todo o conteúdo do ZIP para uma pasta local.
+2. Execute INSTALAR_E_COMPILAR_MIA.bat.
+3. O script utiliza JDK 17/21, Android SDK e Gradle 8.13, preparando ferramentas quando necessário.
+4. O APK será salvo em %USERPROFILE%\Downloads\MIA-Local-0.9.2-debug.apk.
+5. Se houver exatamente um aparelho Android autorizado por ADB, o instalador tentará atualizar o app sem desinstalar a versão anterior.
+
+A capa enviada foi integrada ao ícone e à vinheta de abertura. A vinheta aparece na primeira inicialização após instalar esta versão.
+
+IMPORTANTE: o pacote contém o código-fonte e o automatizador. Não contém APK pré-compilado. A compilação real precisa ser concluída no Windows com internet e ferramentas Android.
+
+O projeto mantém execução local GGUF. Não há Gateway, OpenAI API nem anúncios integrados nesta compilação.
+
+
+ATUALIZACAO 0.9.2: ícone e capa do aplicativo atualizados com o emblema holográfico MIA fornecido pelo usuário.
+
+
+ATUALIZACAO 0.9.2: fluxo de carregamento local com estado visível, validação de integridade, pré-checagem de RAM menos restritiva e exibição do erro técnico real em caso de falha. Compilação e teste em aparelho ainda precisam ser confirmados.
