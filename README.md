@@ -1,55 +1,119 @@
-# MIA Local 0.9.2.2 — aplicativo Android em APK único
+# MIA Local
 
-**Assistente de inteligência artificial com execução local no celular.**
+### YOUR AI. YOUR DEVICE. YOUR RULES.
 
-A MIA Local carrega modelos GGUF compatíveis e executa a inferência no próprio aparelho. Toda a geração de respostas acontece no próprio aparelho.
+**Local AI. No Cloud Required.**
 
-## Compatibilidade
-- Android 11 ou superior (`minSdk 30`).
-- APK único, sem divisão por ABI.
-- O runtime incluído nesta versão contém binário nativo `arm64-v8a`; a inferência local requer Android ARM64.
-- Inferência via CPU. Aceleração GPU não está integrada.
-- Desempenho depende de RAM livre, processador, tamanho do contexto, quantização e arquitetura do modelo.
+---
 
-## Recursos
-- Capa oficial integrada como vinheta de abertura animada em fade/zoom.
-- Superfícies translúcidas e detalhes azul-elétrico, preservando a identidade visual.
-- Configurações com preferências salvas de tema/idioma, privacidade e créditos SM Web Solutions.
-- Tema claro e tradução integral ainda não estão aplicados; a interface permanece em português e no visual escuro.
-- Chat e histórico persistidos localmente.
-- Catálogo de modelos GGUF com download pelo Android DownloadManager.
-- Aviso antes do download, incluindo tamanho, procedência, licença e compatibilidade.
-- Importação de `.gguf` ou `.zip` contendo exatamente um GGUF.
-- Biblioteca privada, validação do cabeçalho GGUF e hash SHA-256.
-- Carregamento e inferência local via llama.cpp.
-- Ditado por voz usando o reconhecedor disponível no Android.
-- Relatório local de crash.
+# 🇺🇸 English
 
-## Privacidade e conexão
-As mensagens e os pesos dos modelos não são enviados a servidores de IA. O acesso à internet é usado para baixar modelos e abrir suas páginas de origem. O ditado utiliza o reconhecedor de voz configurado no Android, que pode depender de um serviço do sistema.
+## About the Project
 
-## Recomendações para aparelhos com pouca memória
-Comece com um modelo pequeno, preferencialmente entre 1B e 2B parâmetros, em quantização Q4 ou menor. Feche outros aplicativos antes de carregar o modelo. Modelos de 3B ou 4B podem não caber na memória disponível, mesmo quando o arquivo GGUF parece pequeno. A MIA faz uma verificação preventiva de RAM, mas isso não garante que todo modelo será carregado.
+**MIA Local** is an Android application developed by **SM Web Solutions**, designed to run compatible artificial intelligence models directly on your device.
 
-O runtime usa contexto de 1536 tokens e até quatro threads de CPU nesta configuração. A resposta é retornada de uma vez, sem streaming token a token.
+Download a model, load it into the application, and chat with your AI without relying on external servers.
 
-## Compilar e instalar no Windows
-1. Extraia o pacote completo.
-2. Execute `INSTALAR_E_COMPILAR_MIA.bat`.
-3. O script procura JDK 17/21, prepara Gradle 8.13 e Android SDK Platform 36 / Build Tools 36.0.0 / Platform-Tools.
-4. O projeto executa `assembleDebug` e copia o APK para `%USERPROFILE%\Downloads\MIA-Local-0.9.2-debug.apk`.
-5. Se encontrar exatamente um aparelho autorizado via ADB, tenta instalar/atualizar sem desinstalar a versão existente.
+## 🚀 Features
 
-Requisitos: Windows 10/11, JDK 17 ou 21, internet na primeira compilação e espaço livre para SDK, Gradle e dependências.
+- Run compatible AI models locally on Android.
+- Support for GGUF model files.
+- Download models to local storage.
+- Offline conversations after downloading a model.
+- No per-message fees.
+- No cloud AI API required for local inference.
 
-## Limites conhecidos
-- Inferência local ARM64 somente nesta distribuição.
-- Sem aceleração GPU.
-- Sem navegação na internet ou acesso direto a arquivos pessoais pelo modelo.
-- Modelos de terceiros têm licenças e comportamentos próprios; confira a página de origem. O rótulo “uncensored” não garante ausência de salvaguardas.
+## 📱 Requirements
 
-## Validação
-Execute `python scripts/validate_project.py` para verificações estruturais. Isso não substitui uma compilação Gradle real nem testes em aparelho físico.
+- Android 11 or later.
+- Compatible ARM64 device.
+- Sufficient RAM and storage for the selected model.
 
+## ⚙️ Getting Started
 
-ATUALIZACAO 0.9.2: ícone e capa do aplicativo atualizados com o emblema holográfico MIA fornecido pelo usuário.
+1. Install MIA Local on your Android device.
+2. Choose a compatible AI model.
+3. Download the model.
+4. Load it into the application.
+5. Start chatting with your local AI!
+
+**Note:** An internet connection is required to download models. Once downloaded, models run locally, subject to your device's hardware capabilities.
+
+## 🛠️ Development
+
+- **Developer:** SM Web Solutions
+- **Project:** MIA Local
+- **Current version:** 0.9.2
+
+MIA Local is an evolving project. Future updates may introduce improvements, additional compatible models, and new features.
+
+## 🤝 Contributions
+
+Suggestions, feedback, testing, and contributions are welcome!
+
+---
+
+# 🇧🇷 Português
+
+## Sobre o Projeto
+
+O **MIA Local** é um aplicativo Android desenvolvido pela **SM Web Solutions**, criado para executar modelos de inteligência artificial compatíveis diretamente no dispositivo.
+
+Baixe um modelo, carregue-o no aplicativo e converse com sua IA sem depender de servidores externos.
+
+## 🚀 Funcionalidades
+
+- Execução local de modelos de IA compatíveis.
+- Suporte a arquivos GGUF.
+- Download de modelos para armazenamento local.
+- Conversas offline após baixar o modelo.
+- Sem cobrança por mensagem.
+- Sem necessidade de API de IA na nuvem para inferência local.
+
+## 📱 Requisitos
+
+- Android 11 ou superior.
+- Dispositivo ARM64 compatível.
+- Memória RAM e armazenamento suficientes para o modelo escolhido.
+
+## ⚙️ Como começar
+
+1. Instale o MIA Local no seu dispositivo Android.
+2. Escolha um modelo de IA compatível.
+3. Baixe o modelo.
+4. Carregue-o no aplicativo.
+5. Comece a conversar com sua IA local!
+
+**Observação:** é necessária conexão com a internet para baixar os modelos. Depois de baixados, os modelos são executados localmente, respeitando os limites de hardware do dispositivo.
+
+## 🛠️ Desenvolvimento
+
+- **Desenvolvedor:** SM Web Solutions
+- **Projeto:** MIA Local
+- **Versão atual:** 0.9.2
+
+O MIA Local continua em desenvolvimento. Futuras atualizações poderão trazer melhorias, novos modelos compatíveis e funcionalidades adicionais.
+
+## 🤝 Contribuições
+
+Sugestões, testes, feedbacks e contribuições são bem-vindos!
+
+---
+
+## 📄 Licensing / Licenciamento
+
+Licensing information for the source code and supported AI models will be provided separately.
+
+As informações de licenciamento do código-fonte e dos modelos compatíveis serão disponibilizadas separadamente.
+
+---
+
+<p align="center">
+
+**MIA LOCAL**
+
+*YOUR AI. YOUR DEVICE. YOUR RULES.*
+
+**Developed by SM Web Solutions**
+
+</p>
